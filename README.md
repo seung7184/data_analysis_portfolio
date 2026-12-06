@@ -1,22 +1,16 @@
-# Seungjae Hong · Financial data science
+# Seungjae Hong
 
-I work in portfolio steering at Rabobank in the Netherlands. My work covers sourcing and checking data for annual credit price calibration, automating the analysis, and explaining how pricing assumptions affect risk-adjusted returns.
+I’m a data scientist in the portfolio steering team at Rabobank in the Netherlands. I work on the annual pricing review for the retail bank. Much of my time goes into getting the data ready, checking it and automating the parts of the analysis we repeat each year.
 
-## Selected projects
+[RIVA](https://github.com/seung7184/riva#worked-example) is the project closest to my day job. I used synthetic loans so I could share the calculations. In one example, I raise funding costs by 50 basis points, keep the booked prices fixed and look at how much exposure falls below the target return.
 
-| Project | Question | Where to look |
-| --- | --- | --- |
-| [RIVA](https://github.com/seung7184/riva) · Python, pandas, Streamlit | If funding costs rise by 50 basis points and booked prices stay fixed, which exposures fall below the return hurdle? | [Reproducible example](https://github.com/seung7184/riva#worked-example) · [scenario implementation](https://github.com/seung7184/riva/blob/main/riva/scenarios.py) |
-| [Lumina](https://github.com/seung7184/lumina) · TypeScript, Next.js | Can a reader trace a claim in an AI-generated research brief back to its source? | [Generation route](https://github.com/seung7184/lumina/blob/main/src/app/api/generate/route.ts) · [citation audit tests](https://github.com/seung7184/lumina/blob/main/src/lib/future/citation-audit.test.ts) |
-| [Vela](https://github.com/seung7184/Vela) · Python | What evidence did a weekly investment review use, and how old was it? | [Snapshot handling](https://github.com/seung7184/Vela/blob/main/src/vela/snapshots.py) · [research context packs](https://github.com/seung7184/Vela/blob/main/docs/context_packs.md) |
-
-RIVA uses synthetic exposures and illustrative assumptions. The examples are independent of my employer’s data and pricing methodology.
+I also work on two research tools. [Lumina](https://github.com/seung7184/lumina) produces notes in Korean or English and lets me go back to the passage behind a claim. [Vela](https://github.com/seung7184/Vela) keeps a dated copy of the inputs to an investment review, so I can see what information was available when I wrote it.
 
 ## Earlier analytics work
 
-- [Absenteeism analysis](Absenteeism_Analysis/absenteeism_analysis.ipynb) and [SQL schema](Absenteeism_Analysis/create_database.sql) — preprocessing employee absence data and structuring the results.
+- [Absenteeism analysis](Absenteeism_Analysis/absenteeism_analysis.ipynb) and [SQL schema](Absenteeism_Analysis/create_database.sql) for an employee absence dataset.
 - [Start-up funding exploration](Start-up%20Funding%20EDA_Prediction/EDA.ipynb) and [predictive modelling notebook](Start-up%20Funding%20EDA_Prediction/PredictiveModel.ipynb).
-- [Daily report automation](create_report.py) — an early Windows script that copies and renames a dated Excel report. Its paths are specific to the original machine.
+- [Daily report automation](create_report.py). An early Windows script for copying yesterday’s Excel report. The file paths are specific to the original machine.
 
 ## Credentials and contact
 
